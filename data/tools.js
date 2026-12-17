@@ -1,6 +1,6 @@
 window.AI_MARKETPLACE = {
   "siteName": "AI市集",
-  "lastUpdated": "2026-12-16",
+  "lastUpdated": "2026-12-17",
   "tools": [
     {
       "id": "github-nousresearch-hermes-agent",
@@ -33,7 +33,7 @@ window.AI_MARKETPLACE = {
       ],
       "score": 99,
       "source": "GitHub API · NousResearch/hermes-agent",
-      "updatedAt": "Stars 273375 · Forks 62655",
+      "updatedAt": "Stars 273666 · Forks 62453",
       "featured": true,
       "url": "https://github.com/NousResearch/hermes-agent"
     },
@@ -68,7 +68,7 @@ window.AI_MARKETPLACE = {
       ],
       "score": 99,
       "source": "GitHub API · langgenius/dify",
-      "updatedAt": "Stars 163148 · Forks 25854",
+      "updatedAt": "Stars 163202 · Forks 25863",
       "featured": true,
       "url": "https://github.com/langgenius/dify"
     },
@@ -103,7 +103,7 @@ window.AI_MARKETPLACE = {
       ],
       "score": 99,
       "source": "GitHub API · langflow-ai/langflow",
-      "updatedAt": "Stars 157322 · Forks 10504",
+      "updatedAt": "Stars 157341 · Forks 10501",
       "featured": true,
       "url": "https://github.com/langflow-ai/langflow"
     },
@@ -138,7 +138,7 @@ window.AI_MARKETPLACE = {
       ],
       "score": 99,
       "source": "GitHub API · langchain-ai/langchain",
-      "updatedAt": "Stars 150858 · Forks 25308",
+      "updatedAt": "Stars 150894 · Forks 25317",
       "featured": true,
       "url": "https://github.com/langchain-ai/langchain"
     },
@@ -173,7 +173,7 @@ window.AI_MARKETPLACE = {
       ],
       "score": 99,
       "source": "GitHub API · Shubhamsaboo/awesome-llm-apps",
-      "updatedAt": "Stars 148240 · Forks 21896",
+      "updatedAt": "Stars 148304 · Forks 21901",
       "featured": true,
       "url": "https://github.com/Shubhamsaboo/awesome-llm-apps"
     },
@@ -208,7 +208,7 @@ window.AI_MARKETPLACE = {
       ],
       "score": 99,
       "source": "GitHub API · harry0703/MoneyPrinterTurbo",
-      "updatedAt": "Stars 149359 · Forks 24117",
+      "updatedAt": "Stars 149478 · Forks 24139",
       "featured": true,
       "url": "https://github.com/harry0703/MoneyPrinterTurbo"
     },
@@ -243,7 +243,7 @@ window.AI_MARKETPLACE = {
       ],
       "score": 99,
       "source": "GitHub API · opendatalab/MinerU",
-      "updatedAt": "Stars 85275 · Forks 7013",
+      "updatedAt": "Stars 85316 · Forks 7015",
       "featured": true,
       "url": "https://github.com/opendatalab/MinerU"
     },
@@ -253,12 +253,12 @@ window.AI_MARKETPLACE = {
       "tagline": "Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with benchmarked context reductions on reviews and large-repo workflows.",
       "description": "tirth8205/code-review-graph 来自 GitHub 公开热榜搜索，适合放入“公开平台热度”推荐区。",
       "types": [
-        "工作流",
+        "本地模型",
         "开源"
       ],
       "scenarios": [
-        "自动化",
-        "办公"
+        "编程",
+        "自动化"
       ],
       "regions": [
         "GitHub",
@@ -278,7 +278,7 @@ window.AI_MARKETPLACE = {
       ],
       "score": 99,
       "source": "GitHub API · tirth8205/code-review-graph",
-      "updatedAt": "Stars 33179 · Forks 3023",
+      "updatedAt": "Stars 33189 · Forks 3024",
       "featured": true,
       "url": "https://github.com/tirth8205/code-review-graph"
     },
@@ -313,7 +313,7 @@ window.AI_MARKETPLACE = {
       ],
       "score": 99,
       "source": "GitHub API · openai/openai-agents-python",
-      "updatedAt": "Stars 31295 · Forks 5251",
+      "updatedAt": "Stars 31315 · Forks 5254",
       "featured": true,
       "url": "https://github.com/openai/openai-agents-python"
     },
@@ -348,44 +348,9 @@ window.AI_MARKETPLACE = {
       ],
       "score": 99,
       "source": "GitHub API · Graphify-Labs/graphify",
-      "updatedAt": "Stars 161576 · Forks 15600",
+      "updatedAt": "Stars 161873 · Forks 15634",
       "featured": true,
       "url": "https://github.com/Graphify-Labs/graphify"
-    },
-    {
-      "id": "github-unslothai-unsloth",
-      "name": "unsloth",
-      "tagline": "Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-      "description": "unslothai/unsloth 来自 GitHub 公开热榜搜索，适合放入“公开平台热度”推荐区。",
-      "types": [
-        "本地模型",
-        "开源"
-      ],
-      "scenarios": [
-        "编程",
-        "自动化"
-      ],
-      "regions": [
-        "GitHub",
-        "全球"
-      ],
-      "pricing": "开源免费",
-      "stability": "需看项目成熟度",
-      "latency": "取决于部署方式",
-      "strengths": [
-        "agent",
-        "ai",
-        "chatgpt"
-      ],
-      "weaknesses": [
-        "需要自行判断成熟度",
-        "开源项目通常需要自己部署"
-      ],
-      "score": 99,
-      "source": "GitHub API · unslothai/unsloth",
-      "updatedAt": "Stars 84316 · Forks 7953",
-      "featured": true,
-      "url": "https://github.com/unslothai/unsloth"
     },
     {
       "id": "github-oobabooga-textgen",
@@ -418,7 +383,7 @@ window.AI_MARKETPLACE = {
       ],
       "score": 99,
       "source": "GitHub API · oobabooga/textgen",
-      "updatedAt": "Stars 47766 · Forks 5986",
+      "updatedAt": "Stars 47770 · Forks 5987",
       "featured": true,
       "url": "https://github.com/oobabooga/textgen"
     },
@@ -453,7 +418,7 @@ window.AI_MARKETPLACE = {
       ],
       "score": 99,
       "source": "GitHub API · chatchat-space/Langchain-Chatchat",
-      "updatedAt": "Stars 38719 · Forks 6238",
+      "updatedAt": "Stars 38720 · Forks 6238",
       "featured": true,
       "url": "https://github.com/chatchat-space/Langchain-Chatchat"
     },
@@ -488,7 +453,7 @@ window.AI_MARKETPLACE = {
       ],
       "score": 99,
       "source": "GitHub API · khoj-ai/khoj",
-      "updatedAt": "Stars 38453 · Forks 2595",
+      "updatedAt": "Stars 38462 · Forks 2598",
       "featured": true,
       "url": "https://github.com/khoj-ai/khoj"
     },
